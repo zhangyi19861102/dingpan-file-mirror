@@ -162,7 +162,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   <div id="attachBox"></div>
 </section>
 
-<div class="tip" id="tip" data-i18n-html="tip"><b>使用说明</b><ol><li><b>版本列表</b>：仅列出钉盘中实际存在的安装包，按版本号倒序；更新日志取自《汉邦输出中心版本更新记录》E 列。</li><li><b>版本分类</b>：以 F 列「追踪记录」为准，含「已测试 / 已经测试 / 稳定版本」→ 正式版，其余（待测试 / 禁用 / 空 / 说明）→ Beta 版。</li><li><b>三个下载入口</b>：「钉盘下载」直接唤起已登录的钉钉客户端打开这个安装包（不用网页扫码登录，首次点击浏览器会弹一次「打开钉钉」确认；exe 不能预览，打开后在它右上角点下载图标保存）；「网页下载」在浏览器打开钉盘网页版（首次需扫码）；「海外通道」从 GitHub 下载同一版本；GitHub 上已有该版本的包就点亮，没有则显示灰按钮。</li><li><b>下载统计与搜索</b>：「钉盘下载 N 次 · 海外下载 N 次」是钉钉钉盘与 GitHub 服务端记录的真实下载数，随发布同步刷新；入口链接固定不变，搜索支持版本号、文件名与日志关键词。</li></ol></div>
+<div class="tip" id="tip" data-i18n-html="tip"><b>使用说明</b><ol><li><b>1. 先选对版本</b>：页面只列出当前确实可下载的版本，按版本号倒序。日常使用优先选「正式版」；需要体验新功能或验证某个修复时，再选「Beta 版」。每张卡片里的更新说明会告诉你这一版改了什么。</li><li><b>2. 再选下载通道</b>：「钉盘下载」适合已登录钉钉的电脑，点击后会唤起钉钉客户端，在预览窗右上角点下载图标保存；「网页下载」适合没装客户端或外部电脑，首次需扫码登录；「海外通道」直接从 GitHub 下载同版本安装包，无需钉钉登录，境外或网络受限时优先用它。按钮变灰，表示该版本暂未上传海外安装包。</li><li><b>3. 下载遇到问题</b>：点「钉盘下载」没反应，通常是本机没装钉钉客户端，改用「网页下载」或「海外通道」；浏览器提示「通常不会下载…exe」时，在下载栏点「…」→「保留」即可。安装包不能直接在浏览器里预览，下载后到本地文件夹双击安装。</li><li><b>4. 搜索、收藏与下载数</b>：搜索支持版本号、文件名和更新说明关键词，多个关键词用空格分隔；入口链接固定不变，收藏后下次打开同一链接即可看到最新版本。卡片底部的「钉盘下载 N 次 · 海外下载 N 次」是服务端真实统计，不是本机点击次数。</li></ol></div>
 
 <footer>
   <div id="syncInfo" data-i18n="sync_loading">数据加载中…</div>
@@ -174,7 +174,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
   var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202611301422' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202611301651' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -211,7 +211,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       more_all:"展开全部 {n} 条", more_hide:"收起",
       sync_info:"最近同步：{t} ｜ 数据源：{s} ｜ 日志匹配 {a}/{b} 条",
       dlstats:"钉盘下载 {d} 次 · 海外下载 {o} 次", data_failed:"数据加载失败：",
-      tip:"<b>使用说明</b><ol><li><b>版本列表</b>：仅列出钉盘中实际存在的安装包，按版本号倒序；更新日志取自《汉邦输出中心版本更新记录》E 列。</li><li><b>版本分类</b>：以 F 列「追踪记录」为准，含「已测试 / 已经测试 / 稳定版本」→ 正式版，其余（待测试 / 禁用 / 空 / 说明）→ Beta 版。</li><li><b>三个下载入口</b>：「钉盘下载」直接唤起已登录的钉钉客户端打开这个安装包（不用网页扫码登录，首次点击浏览器会弹一次「打开钉钉」确认；exe 不能预览，打开后在它右上角点下载图标保存）；「网页下载」在浏览器打开钉盘网页版（首次需扫码）；「海外通道」从 GitHub 下载同一版本；GitHub 上已有该版本的包就点亮，没有则显示灰按钮。</li><li><b>下载统计与搜索</b>：「钉盘下载 N 次 · 海外下载 N 次」是钉钉钉盘与 GitHub 服务端记录的真实下载数，随发布同步刷新；入口链接固定不变，搜索支持版本号、文件名与日志关键词。</li></ol>"
+      tip:"<b>使用说明</b><ol><li><b>1. 先选对版本</b>：页面只列出当前确实可下载的版本，按版本号倒序。日常使用优先选「正式版」；需要体验新功能或验证某个修复时，再选「Beta 版」。每张卡片里的更新说明会告诉你这一版改了什么。</li><li><b>2. 再选下载通道</b>：「钉盘下载」适合已登录钉钉的电脑，点击后会唤起钉钉客户端，在预览窗右上角点下载图标保存；「网页下载」适合没装客户端或外部电脑，首次需扫码登录；「海外通道」直接从 GitHub 下载同版本安装包，无需钉钉登录，境外或网络受限时优先用它。按钮变灰，表示该版本暂未上传海外安装包。</li><li><b>3. 下载遇到问题</b>：点「钉盘下载」没反应，通常是本机没装钉钉客户端，改用「网页下载」或「海外通道」；浏览器提示「通常不会下载…exe」时，在下载栏点「…」→「保留」即可。安装包不能直接在浏览器里预览，下载后到本地文件夹双击安装。</li><li><b>4. 搜索、收藏与下载数</b>：搜索支持版本号、文件名和更新说明关键词，多个关键词用空格分隔；入口链接固定不变，收藏后下次打开同一链接即可看到最新版本。卡片底部的「钉盘下载 N 次 · 海外下载 N 次」是服务端真实统计，不是本机点击次数。</li></ol>"
     },
     en: {
       lang_aria:"Language", title:"Han-Bond Print System · Releases",
@@ -233,7 +233,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       more_all:"Show all {n}", more_hide:"Collapse",
       sync_info:"Last sync: {t} | Source: {s} | Changelog matched {a}/{b}",
       dlstats:"DingTalk {d} · Overseas {o} downloads", data_failed:"Failed to load data: ",
-      tip:"<b>How to use</b><ol><li><b>Version list</b>: only installers actually present in DingTalk Drive, newest first; changelog comes from column E of the Han-Bond Print System upgrade log.</li><li><b>Classification</b>: column F (Tracking Record) decides — tested / stable = Stable, anything else (pending / disabled / blank / notes) = Beta.</li><li><b>Three download channels</b>: “DingTalk Drive” opens this installer straight in your signed-in DingTalk desktop client (no QR scan in the browser; the browser asks for confirmation once — an .exe cannot be previewed, so click the download icon in its own top-right corner to save); “Web Download” opens the DingTalk web page (QR sign-in on first use); “Overseas Mirror” downloads the same build from GitHub; offered per version — lit whenever that build is on GitHub.</li><li><b>Counters and search</b>: “DingTalk N · Overseas N downloads” are real server-side counts from DingTalk Drive and GitHub, refreshed on each publish; the entry link never changes, and search covers versions, filenames and changelog keywords.</li></ol>"
+      tip:"<b>How to use</b><ol><li><b>1. Pick the right version</b>: only builds that can actually be downloaded are listed, newest first. Choose <b>Stable</b> for everyday use; choose <b>Beta</b> when you want to try new features or verify a fix. The release notes on each card tell you what changed in that build.</li><li><b>2. Pick a download channel</b>: <b>DingTalk Drive</b> is the fastest option on a computer with DingTalk signed in — it opens the client; click the download icon in the preview window’s top-right corner to save. <b>Web Download</b> is for machines without the client or external computers; first use requires a QR sign-in. <b>Overseas Mirror</b> downloads the same build directly from GitHub with no DingTalk sign-in — use it abroad or when the corporate network blocks DingTalk. A greyed-out button means that build has not been uploaded to GitHub yet.</li><li><b>3. If a download does not start</b>: if “DingTalk Drive” does nothing, the DingTalk desktop client is probably not installed — use Web Download or Overseas Mirror instead. If the browser warns “...exe is not commonly downloaded”, click “...” → “Keep”. Installers cannot be previewed in the browser; once downloaded, run the file from your local folder.</li><li><b>4. Search, bookmark and read the counters</b>: search covers version numbers, file names and keywords in the release notes; separate multiple keywords with spaces. The entry link never changes — bookmark it and reopen the same link to see the latest release. “DingTalk N · Overseas N downloads” are real server-side counts, not local click counts.</li></ol>"
     }
   };
   function t(k){var m=I18N[state.lang]||I18N.zh;return m[k]==null?(I18N.zh[k]==null?k:I18N.zh[k]):m[k]}
@@ -410,7 +410,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   if(window.RELEASE_DATA){ init(window.RELEASE_DATA); }
   else{
     var sc = new URLSearchParams(location.search).get("sharecode") || "";
-    fetch("releases.json?v=202611301422" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
+    fetch("releases.json?v=202611301651" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
       .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
       .then(init).catch(function(e){fail(e.message)});
   }
