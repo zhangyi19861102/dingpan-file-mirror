@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-04 10:08:49",
+  "generated_at": "2026-12-04 13:49:54",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-04T10:08:35",
+  "stats_at": "2026-12-04T13:49:47",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -91,6 +91,32 @@
       "sha256": "a0ae05d2649c4644ae0d63e55f1876a0ed6f1bd9eb825eb47edec871597b2eb8",
       "version": "1.0.0.1Beta4",
       "download_count": 1,
+      "label": "海外通道",
+      "label_en": "Overseas Mirror",
+      "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
+      "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
+    },
+    "han-bondprintsystem_setup_1.0.0.1beta6": {
+      "asset": "Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "tag": "v1.1",
+      "size": 68754030,
+      "sha256": "5daf18b5399de48d4598ef5986dd376ce5f1b67c1ca50163606a6e837a3bbff9",
+      "version": "1.0.0.1Beta6",
+      "download_count": 0,
+      "label": "海外通道",
+      "label_en": "Overseas Mirror",
+      "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
+      "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
+    },
+    "1.0.0.1Beta6": {
+      "asset": "Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "tag": "v1.1",
+      "size": 68754030,
+      "sha256": "5daf18b5399de48d4598ef5986dd376ce5f1b67c1ca50163606a6e837a3bbff9",
+      "version": "1.0.0.1Beta6",
+      "download_count": 0,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
