@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-05 09:29:59",
+  "generated_at": "2026-12-05 09:41:18",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-05T09:29:53",
+  "stats_at": "2026-12-05T09:41:08",
   "mirror": {
     "package": {
       "label": "海外通道",
-      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta7.exe",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
       "label_en": "Overseas Mirror",
       "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Latest version only.",
       "direct": true,
       "fallback_url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases#hboc",
       "tag": "v1.1",
-      "asset": "Han-Bond-Print-System_1.0.0.1Beta6.exe",
-      "size": 68754030,
-      "sha256": "5daf18b5399de48d4598ef5986dd376ce5f1b67c1ca50163606a6e837a3bbff9",
+      "asset": "Han-Bond-Print-System_1.0.0.1Beta7.exe",
+      "size": 68763874,
+      "sha256": "4013533642db91b69e775df2a8a1c0be8f6d3da1c58669122bc6fedfe1762273",
       "note_en_page": "Overseas mirror: opens the GitHub download page and jumps to the matching file, where you click the filename to download. No DingTalk sign-in needed."
     }
   },
@@ -125,6 +125,32 @@
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
       "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
+    },
+    "Han-Bond Print System_setup_1.0.0.1Beta7": {
+      "asset": "Han-Bond-Print-System_1.0.0.1Beta7.exe",
+      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta7.exe",
+      "tag": "v1.1",
+      "size": 68763874,
+      "sha256": "4013533642db91b69e775df2a8a1c0be8f6d3da1c58669122bc6fedfe1762273",
+      "version": "1.0.0.1Beta7",
+      "download_count": 0,
+      "label": "海外通道",
+      "label_en": "Overseas Mirror",
+      "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
+      "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
+    },
+    "1.0.0.1Beta7": {
+      "asset": "Han-Bond-Print-System_1.0.0.1Beta7.exe",
+      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta7.exe",
+      "tag": "v1.1",
+      "size": 68763874,
+      "sha256": "4013533642db91b69e775df2a8a1c0be8f6d3da1c58669122bc6fedfe1762273",
+      "version": "1.0.0.1Beta7",
+      "download_count": 0,
+      "label": "海外通道",
+      "label_en": "Overseas Mirror",
+      "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
+      "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
     }
   },
   "storage": {
@@ -139,14 +165,52 @@
     "note": "钉钉 → 工作台 / 钉盘 → 团队文件 → 全员文件夹 → 研发部 → 发布软件 → 汉邦输出中心 发布版本",
     "record_name": "汉邦输出中心版本更新记录.xlsx",
     "channel_rule": "以《汉邦输出中心版本更新记录》F 列『追踪记录』判定：含『已测试 / 已经测试 / 稳定版本』→ 正式版；其余（待测试 / 禁用 / 空 / 说明）→ Beta 版。D 列为软件版本号，E 列为当前版本更新日志。",
-    "file_count": 5,
-    "package_count": 4,
-    "record_matched": 4,
-    "last_sync": "2026-12-05T09:29:51",
+    "file_count": 6,
+    "package_count": 5,
+    "record_matched": 5,
+    "last_sync": "2026-12-05T09:41:07",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
   "releases": [
+    {
+      "id": "hboc-han-bondprintsystem_setup_1.0.0.1beta7",
+      "version": "Han-Bond Print System_setup_1.0.0.1Beta7",
+      "version_short": "1.0.0.1Beta7",
+      "version_raw": "Han-Bond Print System_setup_1.0.0.1Beta7.exe",
+      "date": "2026-12-05",
+      "channel": "beta",
+      "beta": true,
+      "status": "待测试",
+      "notes": [
+        "1）处理页眉、页脚功能的BUG；",
+        "2）处理自动打印功能的BUG；"
+      ],
+      "notes_en": [
+        "Fixed bugs in the header and footer feature.",
+        "Fixed bugs in the auto-print feature."
+      ],
+      "origin": "dingtalk",
+      "matched_record": true,
+      "file": {
+        "name": "Han-Bond Print System_setup_1.0.0.1Beta7.exe",
+        "size": "65.6 MB",
+        "dl_url": "dingtalk://dingtalkclient/page/yunpan?route=previewDentry&spaceId=797027777&fileId=245825749971&type=file",
+        "web_url": "https://alidocs.dingtalk.com/i/nodes/lyQod3RxJKNR4E9BcYeyq4pXVkb4Mw9r",
+        "node_id": "lyQod3RxJKNR4E9BcYeyq4pXVkb4Mw9r",
+        "dentry_id": "245825749971",
+        "url_kind": "dingtalk",
+        "created_time": "2026-12-05 09:35",
+        "modify_time": "2026-12-05 09:35",
+        "matched": true,
+        "missing": false
+      },
+      "last_upload": "2026-12-05 09:35",
+      "stats": {
+        "dingtalk": 0,
+        "overseas": 0
+      }
+    },
     {
       "id": "hboc-han-bondprintsystem_setup_1.0.0.1beta6",
       "version": "Han-Bond Print System_setup_1.0.0.1Beta6",
