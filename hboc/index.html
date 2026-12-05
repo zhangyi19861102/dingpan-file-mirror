@@ -174,7 +174,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
   var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202612050601' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612050736' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -289,19 +289,23 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       ? r.notes_en : ((r && r.notes) || []);
   }
 
+  /* 展开全部的日志数组按索引缓存在 JS 变量里，不塞进 HTML 属性：
+     esc() 基于 textContent→innerHTML，不会转义双引号，JSON 放进双引号属性会被截断 */
+  var moreNotes = {};
   function notesHtml(notes, idx){
     notes = notes || [];
     if(!notes.length) return "";
     var shown = notes.slice(0,3).map(function(n){return "<li>"+esc(n)+"</li>"}).join("");
     var html = '<ul class="notes" id="nt'+idx+'">'+shown+'</ul>';
     if(notes.length>3){
-      html += '<button class="more" data-i="'+idx+'" data-n="'+esc(JSON.stringify(notes))+
-              '">'+tf("more_all",{n:notes.length})+'</button>';
+      moreNotes[idx] = notes;
+      html += '<button class="more" data-i="'+idx+'">'+tf("more_all",{n:notes.length})+'</button>';
     }
     return html;
   }
 
   function render(data){
+    moreNotes = {};
     var rel = data.releases || [], att = data.attachment, mirror = data.mirror || {};
     $("srcPath").textContent = (data.storage && data.storage.source_path) || "";
     $("sAll").textContent = rel.length;
@@ -377,8 +381,10 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
     }
     $("list").querySelectorAll(".more").forEach(function(b){
       b.addEventListener("click",function(){
-        var notes = JSON.parse(b.getAttribute("data-n"));
-        var ul = $("nt"+b.getAttribute("data-i"));
+        var idx = b.getAttribute("data-i");
+        var notes = moreNotes[idx] || [];
+        var ul = $("nt"+idx);
+        if(!ul) return;
         var open = b.getAttribute("data-open")==="1";
         ul.innerHTML = notes.slice(0,open?3:notes.length).map(function(n){return "<li>"+esc(n)+"</li>"}).join("");
         b.textContent = open ? tf("more_all",{n:notes.length}) : t("more_hide");
@@ -410,7 +416,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   if(window.RELEASE_DATA){ init(window.RELEASE_DATA); }
   else{
     var sc = new URLSearchParams(location.search).get("sharecode") || "";
-    fetch("releases.json?v=202612050601" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
+    fetch("releases.json?v=202612050736" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
       .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
       .then(init).catch(function(e){fail(e.message)});
   }
