@@ -1,10 +1,10 @@
 window.RELEASE_DATA = {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-05 09:41:18",
+  "generated_at": "2026-12-05 16:50:00",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-05T09:41:08",
+  "stats_at": "2026-12-05T16:49:52",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -168,7 +168,7 @@ window.RELEASE_DATA = {
     "file_count": 6,
     "package_count": 5,
     "record_matched": 5,
-    "last_sync": "2026-12-05T09:41:07",
+    "last_sync": "2026-12-05T16:49:50",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
@@ -200,14 +200,14 @@ window.RELEASE_DATA = {
         "node_id": "lyQod3RxJKNR4E9BcYeyq4pXVkb4Mw9r",
         "dentry_id": "245825749971",
         "url_kind": "dingtalk",
-        "created_time": "2026-12-05 09:35",
-        "modify_time": "2026-12-05 09:35",
+        "created_time": "2026-12-05 16:35",
+        "modify_time": "2026-12-05 16:35",
         "matched": true,
         "missing": false
       },
-      "last_upload": "2026-12-05 09:35",
+      "last_upload": "2026-12-05 16:35",
       "stats": {
-        "dingtalk": 0,
+        "dingtalk": 2,
         "overseas": 0
       }
     },
@@ -260,12 +260,12 @@ window.RELEASE_DATA = {
         "node_id": "G1DKw2zgV23qAgn6CdxnPxymJB5r9YAn",
         "dentry_id": "245739048856",
         "url_kind": "dingtalk",
-        "created_time": "2026-12-04 09:56",
-        "modify_time": "2026-12-04 09:56",
+        "created_time": "2026-12-04 16:56",
+        "modify_time": "2026-12-04 16:56",
         "matched": true,
         "missing": false
       },
-      "last_upload": "2026-12-04 09:56",
+      "last_upload": "2026-12-04 16:56",
       "stats": {
         "dingtalk": 6,
         "overseas": 0
@@ -296,12 +296,12 @@ window.RELEASE_DATA = {
         "node_id": "ZgpG2NdyVXzBZLmXS57pq3Y48MwvDqPk",
         "dentry_id": "244887863533",
         "url_kind": "dingtalk",
-        "created_time": "2026-11-28 05:27",
-        "modify_time": "2026-11-28 05:27",
+        "created_time": "2026-11-28 12:27",
+        "modify_time": "2026-11-28 12:27",
         "matched": true,
         "missing": false
       },
-      "last_upload": "2026-11-28 05:27",
+      "last_upload": "2026-11-28 12:27",
       "stats": {
         "dingtalk": 1,
         "overseas": 1
@@ -332,12 +332,12 @@ window.RELEASE_DATA = {
         "node_id": "dpYLaezmVNkYDEMKUNGGq0doJrMqPxX6",
         "dentry_id": "244519060112",
         "url_kind": "dingtalk",
-        "created_time": "2026-11-25 09:52",
-        "modify_time": "2026-11-25 09:52",
+        "created_time": "2026-11-25 16:52",
+        "modify_time": "2026-11-25 16:52",
         "matched": true,
         "missing": false
       },
-      "last_upload": "2026-11-25 09:52",
+      "last_upload": "2026-11-25 16:52",
       "stats": {
         "dingtalk": 1,
         "overseas": 2
@@ -372,12 +372,12 @@ window.RELEASE_DATA = {
         "node_id": "P7QG4Yx2Jpn0Xb4AupkXRGyzW9dEq3XD",
         "dentry_id": "243752990511",
         "url_kind": "dingtalk",
-        "created_time": "2026-11-19 04:32",
-        "modify_time": "2026-11-19 04:32",
+        "created_time": "2026-11-19 11:32",
+        "modify_time": "2026-11-19 11:32",
         "matched": true,
         "missing": false
       },
-      "last_upload": "2026-11-19 04:32",
+      "last_upload": "2026-11-19 11:32",
       "stats": {
         "dingtalk": 7,
         "overseas": 3
