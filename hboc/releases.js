@@ -1,10 +1,10 @@
 window.RELEASE_DATA = {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-05 16:50:00",
+  "generated_at": "2026-12-05 18:37:11",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-05T16:49:52",
+  "stats_at": "2026-12-05T18:37:02",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -168,7 +168,7 @@ window.RELEASE_DATA = {
     "file_count": 6,
     "package_count": 5,
     "record_matched": 5,
-    "last_sync": "2026-12-05T16:49:50",
+    "last_sync": "2026-12-05T18:36:10",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
