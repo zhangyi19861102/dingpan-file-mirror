@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-05 07:30:59",
+  "generated_at": "2026-12-05 09:29:59",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-05T07:30:49",
+  "stats_at": "2026-12-05T09:29:53",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -142,7 +142,7 @@
     "file_count": 5,
     "package_count": 4,
     "record_matched": 4,
-    "last_sync": "2026-12-05T07:30:47",
+    "last_sync": "2026-12-05T09:29:51",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
@@ -196,11 +196,14 @@
         "node_id": "G1DKw2zgV23qAgn6CdxnPxymJB5r9YAn",
         "dentry_id": "245739048856",
         "url_kind": "dingtalk",
+        "created_time": "2026-12-04 09:56",
+        "modify_time": "2026-12-04 09:56",
         "matched": true,
         "missing": false
       },
+      "last_upload": "2026-12-04 09:56",
       "stats": {
-        "dingtalk": 4,
+        "dingtalk": 6,
         "overseas": 0
       }
     },
@@ -229,9 +232,12 @@
         "node_id": "ZgpG2NdyVXzBZLmXS57pq3Y48MwvDqPk",
         "dentry_id": "244887863533",
         "url_kind": "dingtalk",
+        "created_time": "2026-11-28 05:27",
+        "modify_time": "2026-11-28 05:27",
         "matched": true,
         "missing": false
       },
+      "last_upload": "2026-11-28 05:27",
       "stats": {
         "dingtalk": 1,
         "overseas": 1
@@ -262,9 +268,12 @@
         "node_id": "dpYLaezmVNkYDEMKUNGGq0doJrMqPxX6",
         "dentry_id": "244519060112",
         "url_kind": "dingtalk",
+        "created_time": "2026-11-25 09:52",
+        "modify_time": "2026-11-25 09:52",
         "matched": true,
         "missing": false
       },
+      "last_upload": "2026-11-25 09:52",
       "stats": {
         "dingtalk": 1,
         "overseas": 2
@@ -299,9 +308,12 @@
         "node_id": "P7QG4Yx2Jpn0Xb4AupkXRGyzW9dEq3XD",
         "dentry_id": "243752990511",
         "url_kind": "dingtalk",
+        "created_time": "2026-11-19 04:32",
+        "modify_time": "2026-11-19 04:32",
         "matched": true,
         "missing": false
       },
+      "last_upload": "2026-11-19 04:32",
       "stats": {
         "dingtalk": 7,
         "overseas": 3
