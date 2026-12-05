@@ -178,7 +178,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
   var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202612051837' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612051917' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -376,6 +376,15 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
         /* 追踪记录（F列）状态条按用户要求不再展示（2026-11-25），仅保留数据用于分类与搜索 */
         var st = "";
         var fsz = f.size ? ' · '+esc(f.size) : "";
+        var pt = pubTime(r);
+        /* 补丁时间只在版本被更新过（重新上传/重新打包）时才显示：
+           ① 钉盘里该文件自首次上传后被改动过（modify_time ≠ created_time）
+           ② 或者该版本的安装包另有更晚的一份（last_upload ≠ modify_time）
+           两者都不成立 = 刚上传后没再动过，没有「补丁」可言，隐藏该行。 */
+        var ct2 = f.created_time || "", mt2 = f.modify_time || "";
+        var touched = (ct2 && mt2) ? (mt2 !== ct2) : false;
+        var later = (r.last_upload && mt2) ? (r.last_upload !== mt2) : false;
+        var showPatch = !!(r.last_upload && (touched || later));
         var dk = r.version || r.version_short || f.name || String(i);
         /* 海外通道按版本匹配：GitHub 上存在同版本附件就点亮，没传的版本显示灰按钮 */
         var mvmap = data.mirror_versions || {};
@@ -386,8 +395,10 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
         return '<div class="item" data-dli="'+i+'">'+
           '<div class="row"><span class="ver">'+esc(r.version||r.version_short)+'</span>'+badge+
           '<div class="datebox"><div class="dlab">'+esc(t("pub_label"))+'</div>'+
-          '<div class="dval">'+esc(pubTime(r))+'</div>'+
-          (r.last_upload?'<div class="dlab dsec">'+esc(t("file_updated"))+'</div><div class="dval dsec">'+esc(r.last_upload)+'</div>':'')+'</div></div>'+
+          '<div class="dval">'+esc(pt)+'</div>'+
+          /* 补丁时间只在版本被更新过（重新上传/重新打包）时才显示：
+             页面上「发布时间 == 补丁时间」= 刚上传后没再动过，没有「补丁」可言，隐藏该行 */
+          (showPatch?'<div class="dlab dsec">'+esc(t("file_updated"))+'</div><div class="dval dsec">'+esc(r.last_upload)+'</div>':'')+'</div></div>'+
           '<p class="fname">'+esc(f.name||r.version_raw||"")+fsz+'</p>'+ st + notesHtml(pickNotes(r),i)+
           '<div class="foot">'+links+'<span class="meta">'+esc(pickNotes(r).length)+' '+esc(t("notes_unit"))+'</span>'+
             '<span class="dlcount">'+esc(dlStats(r))+'</span></div>'+
@@ -431,7 +442,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   if(window.RELEASE_DATA){ init(window.RELEASE_DATA); }
   else{
     var sc = new URLSearchParams(location.search).get("sharecode") || "";
-    fetch("releases.json?v=202612051837" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
+    fetch("releases.json?v=202612051917" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
       .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
       .then(init).catch(function(e){fail(e.message)});
   }
