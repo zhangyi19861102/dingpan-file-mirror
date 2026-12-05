@@ -1,19 +1,23 @@
 {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-05 06:01:21",
+  "generated_at": "2026-12-05 07:30:59",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-05T06:01:13",
+  "stats_at": "2026-12-05T07:30:49",
   "mirror": {
     "package": {
       "label": "海外通道",
-      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases#hboc",
-      "note": "海外通道：打开 GitHub 下载页并自动定位到对应文件，点击文件名即可下载；境外/网络受限时用，无需登录钉钉。",
+      "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
       "label_en": "Overseas Mirror",
       "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Latest version only.",
-      "direct": false,
+      "direct": true,
       "fallback_url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases#hboc",
+      "tag": "v1.1",
+      "asset": "Han-Bond-Print-System_1.0.0.1Beta6.exe",
+      "size": 68754030,
+      "sha256": "5daf18b5399de48d4598ef5986dd376ce5f1b67c1ca50163606a6e837a3bbff9",
       "note_en_page": "Overseas mirror: opens the GitHub download page and jumps to the matching file, where you click the filename to download. No DingTalk sign-in needed."
     }
   },
@@ -96,7 +100,7 @@
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
       "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
     },
-    "han-bondprintsystem_setup_1.0.0.1beta6": {
+    "Han-Bond Print System_setup_1.0.0.1Beta6": {
       "asset": "Han-Bond-Print-System_1.0.0.1Beta6.exe",
       "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond-Print-System_1.0.0.1Beta6.exe",
       "tag": "v1.1",
@@ -137,29 +141,53 @@
     "channel_rule": "以《汉邦输出中心版本更新记录》F 列『追踪记录』判定：含『已测试 / 已经测试 / 稳定版本』→ 正式版；其余（待测试 / 禁用 / 空 / 说明）→ Beta 版。D 列为软件版本号，E 列为当前版本更新日志。",
     "file_count": 5,
     "package_count": 4,
-    "record_matched": 3,
-    "last_sync": "2026-12-04T10:03:42",
+    "record_matched": 4,
+    "last_sync": "2026-12-05T07:30:47",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
   "releases": [
     {
       "id": "hboc-han-bondprintsystem_setup_1.0.0.1beta6",
-      "version": "han-bondprintsystem_setup_1.0.0.1beta6",
+      "version": "Han-Bond Print System_setup_1.0.0.1Beta6",
       "version_short": "1.0.0.1Beta6",
       "version_raw": "Han-Bond Print System_setup_1.0.0.1Beta6.exe",
       "date": "2026-12-04",
-      "channel": "beta",
-      "beta": true,
-      "status": "",
+      "channel": "stable",
+      "beta": false,
+      "status": "已测试",
       "notes": [
-        "钉盘新增安装包：Han-Bond Print System_setup_1.0.0.1Beta6.exe；升级记录中暂无对应日志，暂列 Beta 版"
+        "1、更改打印中心启动画面为最新汉邦LOGO。",
+        "2、优化了文件打印时的进度条，可以直观的在文件窗口查看打印完成的百分比。",
+        "3、优化打印范围功能，在绘图模式下可以手动设置文件打印起始和终止位置。",
+        "4、解决了网口打印文件两侧停顿时间长的问题，目前网口打印文件时间和USB打印时间基本相同。",
+        "5、优化了自动打印文件份数按钮位置，更易于操作。",
+        "6、增加自动打印列表文件上下移动时直接拖拽功能。",
+        "7、新增文件打印历史查看功能，可以查看以前的打印记录。打开路径在文件的下拉菜单中。",
+        "8、完善页面设置的页眉页脚打印设置功能，增加了页眉/页脚字号选择。",
+        "9、增加了绘图打印超宽文件<自动分割>时，选择分割文件旋转或不旋转功能。注意：切绘和带有页眉页脚绘图时不可使用自动分割功能。",
+        "10、在打印中心设置选项中，增加切绘时选择切割线顺时针还是逆时针方向。",
+        "11、增加自动打印中机器取消打印，打印中心弹窗选择<取消当前文件>/<取消所有文件>功能。",
+        "12、优化打印中心打开时，自动打印目录中已存在的文件启动打印问题。鼠标右键菜单中可以选择<开始本文件打印>或<开始顺序打印>。",
+        "13、优化PLT文件合并功能，完善文件路径和合并状态显示。"
       ],
       "notes_en": [
-        "New installer added on DingTalk Drive: Han-Bond Print System_setup_1.0.0.1Beta6.exe; no matching log in the update record yet, listed as Beta for now."
+        "Changed the Print Center splash screen to the latest HanBond LOGO.",
+        "Improved the progress bar during file printing; the printing completion percentage can now be viewed directly in the file window.",
+        "Improved the print range feature: in drawing mode you can manually set the start and end positions of file printing.",
+        "Fixed the long pause on both sides when printing via network port; network printing time is now basically the same as USB printing.",
+        "Repositioned the auto-print copy count button for easier operation.",
+        "Added direct drag-and-drop support for moving files up and down in the auto-print list.",
+        "Added a print history viewer to review previous print records; open it from the file drop-down menu.",
+        "Enhanced the header/footer print settings in page setup, with new header/footer font size selection.",
+        "Added an option to rotate or not rotate split files when auto-splitting extra-wide drawing files. Note: auto-split cannot be used with cut-plot or when drawing with headers/footers.",
+        "Added an option in Print Center settings to choose clockwise or counterclockwise cutting-line direction for cut plotting.",
+        "Added a prompt when the machine cancels printing during auto-print, letting you choose <Cancel Current File> / <Cancel All Files> in the Print Center dialog.",
+        "Fixed the issue where existing files in the auto-print folder would not start printing when Print Center opens; the right-click menu lets you choose <Start This File> or <Start Sequential Printing>.",
+        "Improved the PLT file merge feature, with better display of file paths and merge status."
       ],
       "origin": "dingtalk",
-      "matched_record": false,
+      "matched_record": true,
       "file": {
         "name": "Han-Bond Print System_setup_1.0.0.1Beta6.exe",
         "size": "65.6 MB",
