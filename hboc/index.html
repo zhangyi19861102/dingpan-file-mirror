@@ -176,7 +176,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
   var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202612050929' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612050945' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -373,6 +373,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
                                        : '<span class="badge stable">'+esc(t("badge_stable"))+'</span>';
         /* 追踪记录（F列）状态条按用户要求不再展示（2026-11-25），仅保留数据用于分类与搜索 */
         var st = "";
+        var fsz = f.size ? ' · '+esc(f.size) : "";
         var dk = r.version || r.version_short || f.name || String(i);
         /* 海外通道按版本匹配：GitHub 上存在同版本附件就点亮，没传的版本显示灰按钮 */
         var mvmap = data.mirror_versions || {};
@@ -382,9 +383,9 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
         var links = dlButtons(f, mo, mon, dk);
         return '<div class="item" data-dli="'+i+'">'+
           '<div class="row"><span class="ver">'+esc(r.version||r.version_short)+'</span>'+badge+
-          '<div class="datebox"><div class="date">'+esc(pubTime(r))+' · '+esc(f.size||"")+'</div>'+
+          '<div class="datebox"><div class="date">'+esc(pubTime(r))+'</div>'+
           (r.last_upload?'<div class="fupd">'+esc(tf("file_updated",{d:r.last_upload}))+'</div>':'')+'</div></div>'+
-          '<p class="fname">'+esc(f.name||r.version_raw||"")+'</p>'+ st + notesHtml(pickNotes(r),i)+
+          '<p class="fname">'+esc(f.name||r.version_raw||"")+fsz+'</p>'+ st + notesHtml(pickNotes(r),i)+
           '<div class="foot">'+links+'<span class="meta">'+esc(pickNotes(r).length)+' '+esc(t("notes_unit"))+'</span>'+
             '<span class="dlcount">'+esc(dlStats(r))+'</span></div>'+
         '</div>';
