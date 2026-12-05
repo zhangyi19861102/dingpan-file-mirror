@@ -51,7 +51,9 @@ h1{margin:0;font-size:22px;font-weight:650;letter-spacing:.2px;text-align:center
 .badge{display:inline-block;padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600}
 .badge.stable{background:var(--stable-bg);color:var(--stable)}
 .badge.beta{background:var(--beta-bg);color:var(--beta)}
-.date{color:var(--ink3);font-size:12px;margin-left:auto}
+.datebox{margin-left:auto;text-align:right;line-height:1.5}
+.date{color:var(--ink3);font-size:12px}
+.fupd{color:var(--ink3);font-size:11px}
 .fname{color:var(--ink3);font-size:12px;margin:4px 0 0;word-break:break-all}
 .status{font-size:12px;color:var(--ink2);margin:7px 0 0;padding:6px 10px;background:var(--bg);border-radius:6px}
 .notes{margin:11px 0 0;padding-left:18px;color:var(--ink2);font-size:13px}
@@ -107,7 +109,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 .tip li{margin:5px 0}
 .tip li::marker{color:var(--brand);font-weight:600}
 @media(max-width:640px){
-  .wrap{padding:16px 12px 40px}.sec{padding:16px}.date{margin-left:0}
+  .wrap{padding:16px 12px 40px}.sec{padding:16px}.datebox{margin-left:0;text-align:left}
   .head{grid-template-columns:1fr auto;row-gap:10px}
   .brand{grid-column:1;grid-row:1}.brand img{width:104px}
   h1{grid-column:1/-1;grid-row:2}
@@ -174,7 +176,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
   var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202612050736' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612050929' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -207,6 +209,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       ti_mirror_off:"该版本暂无海外通道（GitHub 上还没传这个版本的安装包），请先用钉盘下载",
       no_version:"没有匹配的版本。",
       badge_stable:"正式版", badge_beta:"Beta 版",
+      pub_label:"发布时间 ", file_updated:"更新时间 {d}",
       status_label:"追踪记录（F 列）：", notes_unit:"条更新日志",
       more_all:"展开全部 {n} 条", more_hide:"收起",
       sync_info:"最近同步：{t} ｜ 数据源：{s} ｜ 日志匹配 {a}/{b} 条",
@@ -229,6 +232,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       ti_mirror_off:"No overseas mirror for this build yet — the package for this version has not been uploaded to GitHub, please use DingTalk Drive",
       no_version:"No matching versions.",
       badge_stable:"Stable", badge_beta:"Beta",
+      pub_label:"Released ", file_updated:"Updated {d}",
       status_label:"Tracking (col F): ", notes_unit:"changelog entries",
       more_all:"Show all {n}", more_hide:"Collapse",
       sync_info:"Last sync: {t} | Source: {s} | Changelog matched {a}/{b}",
@@ -238,6 +242,12 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   };
   function t(k){var m=I18N[state.lang]||I18N.zh;return m[k]==null?(I18N.zh[k]==null?k:I18N.zh[k]):m[k]}
   function tf(k,v){var s=t(k);for(var p in v){s=s.split("{"+p+"}").join(v[p])}return s}
+  /* 发布时间：表格只给日期；钉盘文件创建时间的日期一致时补真实时分 */
+  function pubTime(r){
+    var pub=r.date||"", ct=((r.file||{}).created_time)||"";
+    if(pub&&ct&&ct.slice(0,10)===pub)pub=ct;
+    return t("pub_label")+(pub||"");
+  }
   function mLabel(m){return !m?t("btn_mirror"):(state.lang==="en"?(m.label_en||t("btn_mirror")):(m.label||t("btn_mirror")))}
 
   /* 三个下载入口：钉盘下载（蓝，点开直接唤起钉钉客户端）/ 网页下载（灰白）/ 海外通道（绿，仅最新版可点） */
@@ -372,7 +382,8 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
         var links = dlButtons(f, mo, mon, dk);
         return '<div class="item" data-dli="'+i+'">'+
           '<div class="row"><span class="ver">'+esc(r.version||r.version_short)+'</span>'+badge+
-          '<span class="date">'+esc(r.date||"")+' · '+esc(f.size||"")+'</span></div>'+
+          '<div class="datebox"><div class="date">'+esc(pubTime(r))+' · '+esc(f.size||"")+'</div>'+
+          (r.last_upload?'<div class="fupd">'+esc(tf("file_updated",{d:r.last_upload}))+'</div>':'')+'</div></div>'+
           '<p class="fname">'+esc(f.name||r.version_raw||"")+'</p>'+ st + notesHtml(pickNotes(r),i)+
           '<div class="foot">'+links+'<span class="meta">'+esc(pickNotes(r).length)+' '+esc(t("notes_unit"))+'</span>'+
             '<span class="dlcount">'+esc(dlStats(r))+'</span></div>'+
@@ -416,7 +427,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   if(window.RELEASE_DATA){ init(window.RELEASE_DATA); }
   else{
     var sc = new URLSearchParams(location.search).get("sharecode") || "";
-    fetch("releases.json?v=202612050736" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
+    fetch("releases.json?v=202612050929" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
       .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
       .then(init).catch(function(e){fail(e.message)});
   }
