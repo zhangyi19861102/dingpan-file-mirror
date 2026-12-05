@@ -51,9 +51,11 @@ h1{margin:0;font-size:22px;font-weight:650;letter-spacing:.2px;text-align:center
 .badge{display:inline-block;padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600}
 .badge.stable{background:var(--stable-bg);color:var(--stable)}
 .badge.beta{background:var(--beta-bg);color:var(--beta)}
-.datebox{margin-left:auto;text-align:right;line-height:1.5}
-.date{color:var(--ink3);font-size:12px}
-.fupd{color:var(--ink3);font-size:11px}
+/* 发布时间 / 补丁时间 拆成「标签列 + 值列」两列网格，右对齐时两列各自整齐对齐 */
+.datebox{margin-left:auto;display:grid;grid-template-columns:auto auto;column-gap:12px;align-items:baseline;justify-content:end;line-height:1.6}
+.dlab{color:var(--ink3);font-size:12px;white-space:nowrap}
+.dval{color:var(--ink3);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dlab.dsec,.dval.dsec{color:#8b8a84}
 .fname{color:var(--ink3);font-size:12px;margin:4px 0 0;word-break:break-all}
 .status{font-size:12px;color:var(--ink2);margin:7px 0 0;padding:6px 10px;background:var(--bg);border-radius:6px}
 .notes{margin:11px 0 0;padding-left:18px;color:var(--ink2);font-size:13px}
@@ -109,7 +111,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 .tip li{margin:5px 0}
 .tip li::marker{color:var(--brand);font-weight:600}
 @media(max-width:640px){
-  .wrap{padding:16px 12px 40px}.sec{padding:16px}.datebox{margin-left:0;text-align:left}
+  .wrap{padding:16px 12px 40px}.sec{padding:16px}.datebox{margin-left:0;justify-content:start}
   .head{grid-template-columns:1fr auto;row-gap:10px}
   .brand{grid-column:1;grid-row:1}.brand img{width:104px}
   h1{grid-column:1/-1;grid-row:2}
@@ -176,7 +178,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
   var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202612050948' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612051837' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -209,10 +211,10 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       ti_mirror_off:"该版本暂无海外通道（GitHub 上还没传这个版本的安装包），请先用钉盘下载",
       no_version:"没有匹配的版本。",
       badge_stable:"正式版", badge_beta:"Beta 版",
-      pub_label:"发布时间（北京时间） ", file_updated:"更新时间（北京时间）{d}",
+      pub_label:"发布时间（UTC+8）", file_updated:"补丁时间（UTC+8）",
       status_label:"追踪记录（F 列）：", notes_unit:"条更新日志",
       more_all:"展开全部 {n} 条", more_hide:"收起",
-      sync_info:"最近同步（北京时间）：{t} ｜ 数据源：{s} ｜ 日志匹配 {a}/{b} 条",
+      sync_info:"最近同步（UTC+8）：{t} ｜ 数据源：{s} ｜ 日志匹配 {a}/{b} 条",
       dlstats:"钉盘下载 {d} 次 · 海外下载 {o} 次", data_failed:"数据加载失败：",
       tip:"<b>使用说明</b><ol><li><b>先选对版本</b>：页面只列出当前确实可下载的版本，按版本号倒序。日常使用优先选「正式版」；需要体验新功能或验证某个修复时，再选「Beta 版」。每张卡片里的更新说明会告诉你这一版改了什么。</li><li><b>再选下载通道</b>：「钉盘下载」适合已登录钉钉的电脑，点击后会唤起钉钉客户端，在预览窗右上角点下载图标保存；「网页下载」适合没装客户端或外部电脑，首次需扫码登录；「海外通道」直接从 GitHub 下载同版本安装包，无需钉钉登录，境外或网络受限时优先用它。按钮变灰，表示该版本暂未上传海外安装包。</li><li><b>下载遇到问题</b>：点「钉盘下载」没反应，通常是本机没装钉钉客户端，改用「网页下载」或「海外通道」；浏览器提示「通常不会下载…exe」时，在下载栏点「…」→「保留」即可。安装包不能直接在浏览器里预览，下载后到本地文件夹双击安装。</li><li><b>搜索、收藏与下载数</b>：搜索支持版本号、文件名和更新说明关键词，多个关键词用空格分隔；入口链接固定不变，收藏后下次打开同一链接即可看到最新版本。卡片底部的「钉盘下载 N 次 · 海外下载 N 次」是服务端真实统计，不是本机点击次数。</li><li><b>问题反馈与建议</b>：使用中遇到问题或有好的建议，欢迎通过钉钉邮箱联系管理员张益：<a href='mailto:zhangyi@han-bond.com'>zhangyi@han-bond.com</a>。</li><li><b>其它软件下载入口</b>：CuttingCenterController 版本入口 <a href='https://acc-releases.app.workbuddy.host/?sharecode=VXMAWYSUSR' target='_blank' rel='noopener'>点此打开</a>；kimo 软件版本入口 <a href='https://kimo-releases.app.workbuddy.host/?sharecode=6AIOMUP4S2' target='_blank' rel='noopener'>点此打开</a>。</li></ol>"
     },
@@ -232,10 +234,10 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
       ti_mirror_off:"No overseas mirror for this build yet — the package for this version has not been uploaded to GitHub, please use DingTalk Drive",
       no_version:"No matching versions.",
       badge_stable:"Stable", badge_beta:"Beta",
-      pub_label:"Released (Beijing Time) ", file_updated:"Updated (Beijing Time) {d}",
+      pub_label:"Released (UTC+8)", file_updated:"Patched (UTC+8)",
       status_label:"Tracking (col F): ", notes_unit:"changelog entries",
       more_all:"Show all {n}", more_hide:"Collapse",
-      sync_info:"Last sync (Beijing Time): {t} | Source: {s} | Changelog matched {a}/{b}",
+      sync_info:"Last sync (UTC+8): {t} | Source: {s} | Changelog matched {a}/{b}",
       dlstats:"DingTalk {d} · Overseas {o} downloads", data_failed:"Failed to load data: ",
       tip:"<b>How to use</b><ol><li><b>Pick the right version</b>: only builds that can actually be downloaded are listed, newest first. Choose <b>Stable</b> for everyday use; choose <b>Beta</b> when you want to try new features or verify a fix. The release notes on each card tell you what changed in that build.</li><li><b>Pick a download channel</b>: <b>DingTalk Drive</b> is the fastest option on a computer with DingTalk signed in — it opens the client; click the download icon in the preview window’s top-right corner to save. <b>Web Download</b> is for machines without the client or external computers; first use requires a QR sign-in. <b>Overseas Mirror</b> downloads the same build directly from GitHub with no DingTalk sign-in — use it abroad or when the corporate network blocks DingTalk. A greyed-out button means that build has not been uploaded to GitHub yet.</li><li><b>If a download does not start</b>: if “DingTalk Drive” does nothing, the DingTalk desktop client is probably not installed — use Web Download or Overseas Mirror instead. If the browser warns “...exe is not commonly downloaded”, click “...” → “Keep”. Installers cannot be previewed in the browser; once downloaded, run the file from your local folder.</li><li><b>Search, bookmark and read the counters</b>: search covers version numbers, file names and keywords in the release notes; separate multiple keywords with spaces. The entry link never changes — bookmark it and reopen the same link to see the latest release. “DingTalk N · Overseas N downloads” are real server-side counts, not local click counts.</li><li><b>Feedback and suggestions</b>: if you run into a problem or have an idea, contact the administrator Zhang Yi by DingTalk email at <a href='mailto:zhangyi@han-bond.com'>zhangyi@han-bond.com</a>.</li><li><b>Other software download portals</b>: CuttingCenterController release portal <a href='https://acc-releases.app.workbuddy.host/?sharecode=VXMAWYSUSR' target='_blank' rel='noopener'>Open here</a>; kimo release portal <a href='https://kimo-releases.app.workbuddy.host/?sharecode=6AIOMUP4S2' target='_blank' rel='noopener'>Open here</a>.</li></ol>"
     }
@@ -246,7 +248,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   function pubTime(r){
     var pub=r.date||"", ct=((r.file||{}).created_time)||"";
     if(pub&&ct&&ct.slice(0,10)===pub)pub=ct;
-    return t("pub_label")+(pub||"");
+    return pub||"";
   }
   function mLabel(m){return !m?t("btn_mirror"):(state.lang==="en"?(m.label_en||t("btn_mirror")):(m.label||t("btn_mirror")))}
 
@@ -383,8 +385,9 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
         var links = dlButtons(f, mo, mon, dk);
         return '<div class="item" data-dli="'+i+'">'+
           '<div class="row"><span class="ver">'+esc(r.version||r.version_short)+'</span>'+badge+
-          '<div class="datebox"><div class="date">'+esc(pubTime(r))+'</div>'+
-          (r.last_upload?'<div class="fupd">'+esc(tf("file_updated",{d:r.last_upload}))+'</div>':'')+'</div></div>'+
+          '<div class="datebox"><div class="dlab">'+esc(t("pub_label"))+'</div>'+
+          '<div class="dval">'+esc(pubTime(r))+'</div>'+
+          (r.last_upload?'<div class="dlab dsec">'+esc(t("file_updated"))+'</div><div class="dval dsec">'+esc(r.last_upload)+'</div>':'')+'</div></div>'+
           '<p class="fname">'+esc(f.name||r.version_raw||"")+fsz+'</p>'+ st + notesHtml(pickNotes(r),i)+
           '<div class="foot">'+links+'<span class="meta">'+esc(pickNotes(r).length)+' '+esc(t("notes_unit"))+'</span>'+
             '<span class="dlcount">'+esc(dlStats(r))+'</span></div>'+
@@ -428,7 +431,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   if(window.RELEASE_DATA){ init(window.RELEASE_DATA); }
   else{
     var sc = new URLSearchParams(location.search).get("sharecode") || "";
-    fetch("releases.json?v=202612050929" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
+    fetch("releases.json?v=202612051837" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
       .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
       .then(init).catch(function(e){fail(e.message)});
   }
