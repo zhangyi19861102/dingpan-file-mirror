@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-07 15:27:51",
+  "generated_at": "2026-12-07 15:39:23",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-07T15:27:41",
+  "stats_at": "2026-12-07T15:39:14",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -194,7 +194,7 @@
     "file_count": 7,
     "package_count": 6,
     "record_matched": 6,
-    "last_sync": "2026-12-07T15:27:40",
+    "last_sync": "2026-12-07T15:39:13",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
@@ -209,10 +209,10 @@
       "beta": true,
       "status": "待测试",
       "notes": [
-        "《汉邦输出中心版本更新记录》E 列暂无该版本日志"
+        "1、解决图形上左右蓝线显示位置不准的问题；"
       ],
       "notes_en": [
-        "No update log for this version in column E of the Han-Bond Output Center Version Update Record."
+        "Fixed an issue where the left and right blue lines in drawings were displayed at inaccurate positions."
       ],
       "origin": "dingtalk",
       "matched_record": true,
@@ -231,7 +231,7 @@
       },
       "last_upload": "2026-12-07 15:24",
       "stats": {
-        "dingtalk": 0,
+        "dingtalk": 2,
         "overseas": 0
       }
     },
@@ -245,8 +245,8 @@
       "beta": true,
       "status": "待测试",
       "notes": [
-        "1）处理页眉、页脚功能的BUG；",
-        "2）处理自动打印功能的BUG；"
+        "1、处理页眉、页脚功能的BUG；",
+        "2、处理自动打印功能的BUG；"
       ],
       "notes_en": [
         "Fixed bugs in the header and footer feature.",
