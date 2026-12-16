@@ -117,6 +117,40 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   h1{grid-column:1/-1;grid-row:2}
   .langsw{grid-column:2;grid-row:1}
 }
+/* ===== IE10/11 兼容兜底：IE 不支持 CSS 变量与 Grid，硬编码色值 + flex 降级。
+   通过 -ms-high-contrast 媒体查询命中 IE，现代浏览器完全忽略本段 ===== */
+@media screen and (-ms-high-contrast: active), screen and (-ms-high-contrast: none){
+  body{background:#f5f6f8;color:#1c2026}
+  a,.more{color:#2563eb}
+  .sub,.sec .desc,.notes,.attach-note,.status{color:#5b6470}
+  .path,.stat,.stat span,.dlab,.dval,.fname,.meta,.dlcount,.empty,footer{color:#8b939e}
+  header.top,.sec,.tip{background:#ffffff;border:1px solid #e3e7ec}
+  .path,.stat{background:#f5f6f8;border:1px solid #e3e7ec}
+  .nav a{background:#ffffff;border:1px solid #e3e7ec;color:#5b6470}
+  .nav a:hover,.nav a.on{border-color:#2563eb;color:#2563eb;background:#eef4ff}
+  .tools input{border:1px solid #e3e7ec;color:#1c2026;background:#fff}
+  .tools input:focus{border-color:#2563eb}
+  .chip{border:1px solid #e3e7ec;background:#fff;color:#5b6470}
+  .chip.on{background:#2563eb;border-color:#2563eb;color:#fff}
+  .item{border:1px solid #e3e7ec;background:#fff}
+  .badge.stable{background:#e7f5f2;color:#0f766e}
+  .badge.beta{background:#fdf3e3;color:#b45309}
+  .dl{width:136px;border:1px solid #2563eb;background:#eef4ff;color:#12467f}
+  #attachment h2,.attach-ico,.attach-dl{color:#7c3aed;background:#f3edff}
+  .langsw{border:1px solid #e3e7ec;background:#fff}
+  .langsw button{color:#5b6470}
+  .langsw button+button{border-left:1px solid #e3e7ec}
+  .langsw button[data-on="1"]{background:#eef4ff;color:#2563eb}
+  .tip li::marker{color:#2563eb}
+  /* Grid 降级为 flex：页头三栏 */
+  .head{display:-ms-flexbox;display:flex;-ms-flex-align:center;align-items:center}
+  .head .brand{-ms-flex:0 0 auto;flex:0 0 auto}
+  .head h1{-ms-flex:1 1 auto;flex:1 1 auto;text-align:center}
+  .head .langsw{-ms-flex:0 0 auto;flex:0 0 auto;margin-left:auto}
+  /* Grid 降级：日期标签+值改为 inline 右对齐 */
+  .datebox{display:block;text-align:right}
+  .datebox .dlab,.datebox .dval{display:inline;margin-right:12px}
+}
 </style>
 </head>
 <body>
@@ -177,12 +211,22 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
 <script>
 /* 静态托管要求子资源也携带 sharecode；解析期同步注入，等价于原来的 <script src> */
 (function(){
-  var sc = new URLSearchParams(location.search).get("sharecode") || "";
-  document.write('<script src="releases.js?v=202612161201' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  /* IE 兜底：IE11 没有 URLSearchParams，解析期用正则取 sharecode，避免抛错导致 releases.js 不被注入 */
+  var sc = "";
+  try{if(window.URLSearchParams){sc = new URLSearchParams(location.search).get("sharecode") || ""}}catch(e){sc = ""}
+  if(!sc){var m = /(?:^|[?&])sharecode=([^&#]*)/.exec(String(location.search||""));
+    if(m){try{sc = decodeURIComponent(m[1])}catch(e){sc = m[1]}}}
+  document.write('<script src="releases.js?v=202612161543' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
 (function(){
+  /* IE 兼容兜底：IE 的 NodeList 没有 forEach，本页 5 处依赖它；缺失时补一个 */
+  if(window.NodeList&&!NodeList.prototype.forEach){
+    NodeList.prototype.forEach=function(cb,thisArg){
+      for(var i=0;i<this.length;i++)cb.call(thisArg,this[i],i,this);
+    };
+  }
   var $ = function(id){return document.getElementById(id)};
   var esc = function(s){var d=document.createElement("div");d.textContent=String(s==null?"":s);return d.innerHTML};
   var el = function(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
@@ -441,10 +485,24 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   function init(d){ window.__D=d; applyLang(); }
   if(window.RELEASE_DATA){ init(window.RELEASE_DATA); }
   else{
-    var sc = new URLSearchParams(location.search).get("sharecode") || "";
-    fetch("releases.json?v=202612161201" + (sc ? "&sharecode=" + encodeURIComponent(sc) : ""))
-      .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
-      .then(init).catch(function(e){fail(e.message)});
+    var sc = "";
+    try{if(window.URLSearchParams){sc = new URLSearchParams(location.search).get("sharecode") || ""}}catch(e){sc = ""}
+    if(!sc){var m = /(?:^|[?&])sharecode=([^&#]*)/.exec(String(location.search||""));
+      if(m){try{sc = decodeURIComponent(m[1])}catch(e){sc = m[1]}}}
+    var url = "releases.json?v=202612161543" + (sc ? "&sharecode=" + encodeURIComponent(sc) : "");
+    if(window.fetch){
+      fetch(url).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
+        .then(init).catch(function(e){fail(e.message)});
+    }else if(window.XMLHttpRequest){
+      /* IE 兜底：fetch 缺失时用 XHR 读取同一份数据 */
+      try{var xhr=new XMLHttpRequest();xhr.open("GET",url,true);
+        xhr.onreadystatechange=function(){if(xhr.readyState===4){
+          if(xhr.status>=200&&xhr.status<300){try{init(JSON.parse(xhr.responseText))}catch(e){fail(e.message)}}
+          else fail("HTTP "+xhr.status);
+        }};
+        xhr.send(null);
+      }catch(e){fail(e.message)}
+    }else fail("no fetch/xhr");
   }
   if(location.hash==="#attachment"){ setTimeout(function(){ location.hash="#attachment"; },80); }
 })();
