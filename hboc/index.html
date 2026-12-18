@@ -216,7 +216,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   try{if(window.URLSearchParams){sc = new URLSearchParams(location.search).get("sharecode") || ""}}catch(e){sc = ""}
   if(!sc){var m = /(?:^|[?&])sharecode=([^&#]*)/.exec(String(location.search||""));
     if(m){try{sc = decodeURIComponent(m[1])}catch(e){sc = m[1]}}}
-  document.write('<script src="releases.js?v=202612180945' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612180956' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -433,8 +433,8 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
         /* 海外通道按版本匹配：GitHub 上存在同版本附件就点亮，没传的版本显示灰按钮 */
         var mvmap = data.mirror_versions || {};
         var mv = mvmap[r.version_short] || mvmap[r.version] || null;
-        var mo = mv || mirror.package;
-        var mon = !!mv || (r === rel[0] && !!(mirror.package && mirror.package.url));
+        var mo = mv;
+        var mon = !!mv;
         var links = dlButtons(f, mo, mon, dk);
         return '<div class="item" data-dli="'+i+'">'+
           '<div class="row"><span class="ver">'+esc(r.version||r.version_short)+'</span>'+badge+
