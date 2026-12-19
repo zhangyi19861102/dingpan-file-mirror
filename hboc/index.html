@@ -216,7 +216,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
   try{if(window.URLSearchParams){sc = new URLSearchParams(location.search).get("sharecode") || ""}}catch(e){sc = ""}
   if(!sc){var m = /(?:^|[?&])sharecode=([^&#]*)/.exec(String(location.search||""));
     if(m){try{sc = decodeURIComponent(m[1])}catch(e){sc = m[1]}}}
-  document.write('<script src="releases.js?v=202612191810' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
+  document.write('<script src="releases.js?v=202612200001' + (sc ? '&sharecode=' + encodeURIComponent(sc) : '') + '"><\/script>');
 })();
 </script>
 <script>
@@ -489,7 +489,7 @@ footer{color:var(--ink3);font-size:12px;text-align:center;margin-top:22px;line-h
     try{if(window.URLSearchParams){sc = new URLSearchParams(location.search).get("sharecode") || ""}}catch(e){sc = ""}
     if(!sc){var m = /(?:^|[?&])sharecode=([^&#]*)/.exec(String(location.search||""));
       if(m){try{sc = decodeURIComponent(m[1])}catch(e){sc = m[1]}}}
-    var url = "releases.json?v=202612191810" + (sc ? "&sharecode=" + encodeURIComponent(sc) : "");
+    var url = "releases.json?v=202612200001" + (sc ? "&sharecode=" + encodeURIComponent(sc) : "");
     if(window.fetch){
       fetch(url).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
         .then(init).catch(function(e){fail(e.message)});
