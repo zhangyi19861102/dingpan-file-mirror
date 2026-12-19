@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-19 10:23:46",
+  "generated_at": "2026-12-19 12:02:47",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-19T10:23:36",
+  "stats_at": "2026-12-19T12:02:36",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -29,7 +29,7 @@
       "size": 68037508,
       "sha256": "47092f1a0f75854dbcc3d728a6caf59b624430cb500f02fdd596617538d9d70f",
       "version": "1.0.0.1Beta2",
-      "download_count": 3,
+      "download_count": 5,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -42,7 +42,7 @@
       "size": 68037508,
       "sha256": "47092f1a0f75854dbcc3d728a6caf59b624430cb500f02fdd596617538d9d70f",
       "version": "1.0.0.1Beta2",
-      "download_count": 3,
+      "download_count": 5,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -55,7 +55,7 @@
       "size": 68155475,
       "sha256": "c3cdbc1185e59e746f43bfe6739a6fbc0bb6ad48be88bde2ef609b0d0969a1a8",
       "version": "1.0.0.1Beta3",
-      "download_count": 2,
+      "download_count": 3,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -68,7 +68,7 @@
       "size": 68155475,
       "sha256": "c3cdbc1185e59e746f43bfe6739a6fbc0bb6ad48be88bde2ef609b0d0969a1a8",
       "version": "1.0.0.1Beta3",
-      "download_count": 2,
+      "download_count": 3,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -81,7 +81,7 @@
       "size": 68706642,
       "sha256": "a0ae05d2649c4644ae0d63e55f1876a0ed6f1bd9eb825eb47edec871597b2eb8",
       "version": "1.0.0.1Beta4",
-      "download_count": 1,
+      "download_count": 2,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -94,7 +94,7 @@
       "size": 68706642,
       "sha256": "a0ae05d2649c4644ae0d63e55f1876a0ed6f1bd9eb825eb47edec871597b2eb8",
       "version": "1.0.0.1Beta4",
-      "download_count": 1,
+      "download_count": 2,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -107,7 +107,7 @@
       "size": 68754030,
       "sha256": "5daf18b5399de48d4598ef5986dd376ce5f1b67c1ca50163606a6e837a3bbff9",
       "version": "1.0.0.1Beta6",
-      "download_count": 0,
+      "download_count": 1,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -120,7 +120,7 @@
       "size": 68754030,
       "sha256": "5daf18b5399de48d4598ef5986dd376ce5f1b67c1ca50163606a6e837a3bbff9",
       "version": "1.0.0.1Beta6",
-      "download_count": 0,
+      "download_count": 1,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -133,7 +133,7 @@
       "size": 68763874,
       "sha256": "4013533642db91b69e775df2a8a1c0be8f6d3da1c58669122bc6fedfe1762273",
       "version": "1.0.0.1Beta7",
-      "download_count": 0,
+      "download_count": 1,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -146,7 +146,7 @@
       "size": 68763874,
       "sha256": "4013533642db91b69e775df2a8a1c0be8f6d3da1c58669122bc6fedfe1762273",
       "version": "1.0.0.1Beta7",
-      "download_count": 0,
+      "download_count": 1,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -159,7 +159,7 @@
       "size": 68767338,
       "sha256": "1ef690f34b78fb914767b0c55e024f1d49edae513c2ef1a00d731f3a79f2afed",
       "version": "1.0.0.1Beta8",
-      "download_count": 0,
+      "download_count": 1,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -172,7 +172,7 @@
       "size": 68767338,
       "sha256": "1ef690f34b78fb914767b0c55e024f1d49edae513c2ef1a00d731f3a79f2afed",
       "version": "1.0.0.1Beta8",
-      "download_count": 0,
+      "download_count": 1,
       "label": "海外通道",
       "label_en": "Overseas Mirror",
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
@@ -232,7 +232,7 @@
       "last_upload": "2026-12-07 15:24",
       "stats": {
         "dingtalk": 4,
-        "overseas": 0
+        "overseas": 1
       }
     },
     {
@@ -270,7 +270,7 @@
       "last_upload": "2026-12-05 16:35",
       "stats": {
         "dingtalk": 2,
-        "overseas": 0
+        "overseas": 1
       }
     },
     {
@@ -330,7 +330,7 @@
       "last_upload": "2026-12-04 16:56",
       "stats": {
         "dingtalk": 6,
-        "overseas": 0
+        "overseas": 1
       }
     },
     {
@@ -366,7 +366,7 @@
       "last_upload": "2026-11-28 12:27",
       "stats": {
         "dingtalk": 1,
-        "overseas": 1
+        "overseas": 2
       }
     },
     {
@@ -402,7 +402,7 @@
       "last_upload": "2026-11-25 16:52",
       "stats": {
         "dingtalk": 1,
-        "overseas": 2
+        "overseas": 3
       }
     },
     {
@@ -442,7 +442,7 @@
       "last_upload": "2026-11-19 11:32",
       "stats": {
         "dingtalk": 7,
-        "overseas": 3
+        "overseas": 5
       }
     }
   ]
