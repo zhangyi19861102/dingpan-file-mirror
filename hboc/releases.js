@@ -1,10 +1,10 @@
 window.RELEASE_DATA = {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-22 06:00:44",
+  "generated_at": "2026-12-22 12:02:16",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-22T06:00:36",
+  "stats_at": "2026-12-22T12:02:06",
   "mirror": {
     "package": {
       "label": "海外通道",
