@@ -1,10 +1,10 @@
 window.RELEASE_DATA = {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-25 16:28:48",
+  "generated_at": "2026-12-25 19:32:08",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-25T16:28:36",
+  "stats_at": "2026-12-25T19:31:55",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -204,8 +204,8 @@ window.RELEASE_DATA = {
       "asset": "Han-Bond.Print.System_setup_1.0.0.2Beta1.exe",
       "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond.Print.System_setup_1.0.0.2Beta1.exe",
       "tag": "v1.1",
-      "size": 56381821,
-      "sha256": "ef085f95f0d39a36923f53af4027e73d974e4784f0338e6d0eeb0a23b64347e4",
+      "size": 56373743,
+      "sha256": "7cdbcda01007ca8ee555c0a7dbc3073ecd1b799128ddda2c556168b918aed114",
       "version": "1.0.0.2Beta1",
       "download_count": 0,
       "label": "海外通道",
@@ -217,8 +217,8 @@ window.RELEASE_DATA = {
       "asset": "Han-Bond.Print.System_setup_1.0.0.2Beta1.exe",
       "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond.Print.System_setup_1.0.0.2Beta1.exe",
       "tag": "v1.1",
-      "size": 56381821,
-      "sha256": "ef085f95f0d39a36923f53af4027e73d974e4784f0338e6d0eeb0a23b64347e4",
+      "size": 56373743,
+      "sha256": "7cdbcda01007ca8ee555c0a7dbc3073ecd1b799128ddda2c556168b918aed114",
       "version": "1.0.0.2Beta1",
       "download_count": 0,
       "label": "海外通道",
@@ -242,7 +242,7 @@ window.RELEASE_DATA = {
     "file_count": 9,
     "package_count": 8,
     "record_matched": 8,
-    "last_sync": "2026-12-25T16:28:32",
+    "last_sync": "2026-12-25T19:31:47",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
@@ -273,11 +273,11 @@ window.RELEASE_DATA = {
         "dentry_id": "248301797154",
         "url_kind": "dingtalk",
         "created_time": "2026-12-25 14:18",
-        "modify_time": "2026-12-25 16:28",
+        "modify_time": "2026-12-25 19:31",
         "matched": true,
         "missing": false
       },
-      "last_upload": "2026-12-25 16:28",
+      "last_upload": "2026-12-25 19:31",
       "stats": {
         "dingtalk": 3,
         "overseas": 0
