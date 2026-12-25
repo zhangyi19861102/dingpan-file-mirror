@@ -1,10 +1,10 @@
 window.RELEASE_DATA = {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2026-12-25 12:44:42",
+  "generated_at": "2026-12-25 12:50:09",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2026-12-25T12:44:31",
+  "stats_at": "2026-12-25T12:49:58",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -174,7 +174,7 @@ window.RELEASE_DATA = {
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
       "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
     },
-    "han-bondprintsystem_setup_1.6.13.811": {
+    "Han-Bond Print System_setup_1.6.13.811": {
       "asset": "Han-Bond.Print.System_setup_1.6.13.811.exe",
       "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond.Print.System_setup_1.6.13.811.exe",
       "tag": "v1.1",
@@ -215,29 +215,29 @@ window.RELEASE_DATA = {
     "channel_rule": "以《汉邦输出中心版本更新记录》F 列『追踪记录』判定：含『已测试 / 已经测试 / 稳定版本』→ 正式版；其余（待测试 / 禁用 / 空 / 说明）→ Beta 版。D 列为软件版本号，E 列为当前版本更新日志。",
     "file_count": 9,
     "package_count": 8,
-    "record_matched": 7,
-    "last_sync": "2026-12-25T12:44:26",
+    "record_matched": 8,
+    "last_sync": "2026-12-25T12:49:56",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
   "releases": [
     {
       "id": "hboc-han-bondprintsystem_setup_1.6.13.811",
-      "version": "han-bondprintsystem_setup_1.6.13.811",
+      "version": "Han-Bond Print System_setup_1.6.13.811",
       "version_short": "1.6.13.811",
       "version_raw": "Han-Bond Print System_setup_1.6.13.811.exe",
       "date": "2026-12-25",
       "channel": "beta",
       "beta": true,
-      "status": "",
+      "status": "待测试",
       "notes": [
-        "钉盘新增安装包：Han-Bond Print System_setup_1.6.13.811.exe；升级记录中暂无对应日志，暂列 Beta 版"
+        "处理一些已知问题"
       ],
       "notes_en": [
-        "New installer added to DingTalk Drive: Han-Bond Print System_setup_1.6.13.811.exe; no matching changelog entry yet, so it is listed as Beta."
+        "Fixed several known issues."
       ],
       "origin": "dingtalk",
-      "matched_record": false,
+      "matched_record": true,
       "file": {
         "name": "Han-Bond Print System_setup_1.6.13.811.exe",
         "size": "53.8 MB",
