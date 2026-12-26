@@ -285,7 +285,9 @@ window.RELEASE_DATA = {
       "notes": [
         "处理一些已知问题"
       ],
-      "notes_en": [],
+      "notes_en": [
+        "Fixed several known issues."
+      ],
       "origin": "dingtalk",
       "matched_record": true,
       "file": {
