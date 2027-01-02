@@ -1,10 +1,10 @@
 window.RELEASE_DATA = {
   "schema_version": 1,
   "product": "hboc",
-  "generated_at": "2027-01-02 17:16:11",
+  "generated_at": "2027-01-02 17:18:53",
   "source": "《汉邦输出中心版本更新记录.xlsx》D/E/F 列",
   "entry_url": "https://zhangyi19861102.github.io/dingpan-file-mirror/hboc/",
-  "stats_at": "2027-01-02T17:15:57",
+  "stats_at": "2027-01-02T17:18:39",
   "mirror": {
     "package": {
       "label": "海外通道",
@@ -252,7 +252,7 @@ window.RELEASE_DATA = {
       "note": "海外通道：从 GitHub 下载同一版本安装包，境外/网络受限时用，无需登录钉钉；按版本匹配，GitHub 上有对应版本的包即可下载。",
       "note_en": "Overseas mirror: downloads the same build from GitHub — use it when DingTalk is blocked or slow; no sign-in needed. Offered per version — available whenever the matching build is on GitHub."
     },
-    "han-bondprintsystem_setup_1.0.2beta3": {
+    "Han-Bond Print System_setup_1.0.2Beta3": {
       "asset": "Han-Bond.Print.System_setup_1.0.2Beta3.exe",
       "url": "https://github.com/zhangyi19861102/dingpan-file-mirror/releases/download/v1.1/Han-Bond.Print.System_setup_1.0.2Beta3.exe",
       "tag": "v1.1",
@@ -293,27 +293,31 @@ window.RELEASE_DATA = {
     "channel_rule": "以《汉邦输出中心版本更新记录》F 列『追踪记录』判定：含『已测试 / 已经测试 / 稳定版本』→ 正式版；其余（待测试 / 禁用 / 空 / 说明）→ Beta 版。D 列为软件版本号，E 列为当前版本更新日志。",
     "file_count": 11,
     "package_count": 10,
-    "record_matched": 9,
-    "last_sync": "2027-01-02T17:15:52",
+    "record_matched": 10,
+    "last_sync": "2027-01-02T17:18:33",
     "note_en": "DingTalk → Workbench / Drive → Team Files → All Staff → R&D → Released Software → Han-Bond Print System"
   },
   "attachment": null,
   "releases": [
     {
       "id": "hboc-han-bondprintsystem_setup_1.0.2beta3",
-      "version": "han-bondprintsystem_setup_1.0.2beta3",
+      "version": "Han-Bond Print System_setup_1.0.2Beta3",
       "version_short": "1.0.2Beta3",
       "version_raw": "Han-Bond Print System_setup_1.0.2Beta3.exe",
       "date": "2027-01-02",
       "channel": "beta",
       "beta": true,
-      "status": "",
+      "status": "待测试",
       "notes": [
-        "钉盘新增安装包：Han-Bond Print System_setup_1.0.2Beta3.exe；升级记录中暂无对应日志，暂列 Beta 版"
+        "1.修复自动打印取消弹窗的BUG。",
+        "2.修复部分文件文字识别错误的BUG"
       ],
-      "notes_en": [],
+      "notes_en": [
+        "Fixed a bug in the auto-print cancel dialog.",
+        "Fixed a bug where text recognition failed for some files."
+      ],
       "origin": "dingtalk",
-      "matched_record": false,
+      "matched_record": true,
       "file": {
         "name": "Han-Bond Print System_setup_1.0.2Beta3.exe",
         "size": "55.0 MB",
